@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T10:05:56Z",
+ "generated": "2026-11-28T20:15:52Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
@@ -273,6 +273,66 @@
    },
    "tool_id": "ekk-subject-fx",
    "version": "1.0.0"
+  },
+  {
+   "category": "Edit",
+   "channel": "stable",
+   "description": "Kéo EKK Tan Biến lên clip: ảnh tan thành hạt ở N frame cuối (Tan) và tụ lại ở N frame đầu (Hiện ra), hoặc kéo thanh In / Out. 22 chuyển cảnh kéo vào giữa 2 clip: gió, bay lên, cát rơi, nổ, xoáy, khói, lá rơi, cháy than hồng, điện, lấp lánh… Cần cài thêm thẻ “EKK Tan Biến – Lõi”.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-tan-bien-1.5.1.zip",
+   "install_contract": "ekk.package/1",
+   "kind": "drfx",
+   "name": "EKK Tan Biến",
+   "platform": "macos",
+   "resolve_compatibility": "21+",
+   "sha256": "e9c6adeaf813a7b23d0d9569792a31e64dbc6645adb06d5a20739273cb6f38ee",
+   "size": 959773,
+   "thumbnail": {
+    "sha256": "8d634cb31b4c37ed97590981ef6bc659b5fa1bf92aeb1792591e1f7e27a22a3c",
+    "size": 110399,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-tan-bien-1.5.1.jpg"
+   },
+   "tool_id": "ekk-tan-bien",
+   "version": "1.5.1"
+  },
+  {
+   "category": "Fusion",
+   "channel": "stable",
+   "description": "Lõi của EKK Tan Biến: node GPU (Metal) làm ảnh tan thành bụi / hạt theo wipe Linear / Radial / Noise / Matte hoặc mask, 10 kiểu bay (gió, toả, hút, xoáy, khói, lá rơi, nổ, xoắn ốc…), hiệu ứng điện / cháy than hồng / lấp lánh. Bắt buộc cho thẻ “EKK Tan Biến”.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-tan-bien-core-1.5.1.zip",
+   "install_contract": "ekk.package/1",
+   "kind": "fuse",
+   "name": "EKK Tan Biến – Lõi",
+   "platform": "macos",
+   "resolve_compatibility": "21+",
+   "sha256": "690d0c2ecd5d80e70c833e7e0ddfdbeb3437865b9fbf1cbf5eb8d80a486cbb6b",
+   "size": 373068,
+   "thumbnail": {
+    "sha256": "8d634cb31b4c37ed97590981ef6bc659b5fa1bf92aeb1792591e1f7e27a22a3c",
+    "size": 110399,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-tan-bien-1.5.1.jpg"
+   },
+   "tool_id": "ekk-tan-bien-core",
+   "version": "1.5.1"
+  },
+  {
+   "category": "Fusion",
+   "channel": "stable",
+   "description": "Bản cho trang Fusion: thêm 1 lần được node EKK Tan Biến và node Polygon đã nối sẵn. Chọn TanBienPolygon, click lên viewer vẽ vùng cần tan — chỉ phần trong Polygon tan, hạt vẫn bay ra ngoài. Cần cài thêm thẻ “EKK Tan Biến – Lõi”.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-tan-bien-fusion-1.5.1.zip",
+   "install_contract": "ekk.package/1",
+   "kind": "setting",
+   "name": "EKK Tan Biến – Fusion (Polygon)",
+   "platform": "macos",
+   "resolve_compatibility": "21+",
+   "sha256": "bcf8bcf190815817ac228cc92d43d6efdb404d6a2bffb18607a319d1aadccc80",
+   "size": 358145,
+   "thumbnail": {
+    "sha256": "8d634cb31b4c37ed97590981ef6bc659b5fa1bf92aeb1792591e1f7e27a22a3c",
+    "size": 110399,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-tan-bien-1.5.1.jpg"
+   },
+   "tool_id": "ekk-tan-bien-fusion",
+   "version": "1.5.1"
   },
   {
    "channel": "stable",
