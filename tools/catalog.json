@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:15:52Z",
+ "generated": "2026-11-30T19:22:25Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
@@ -135,24 +135,16 @@
    "version": "2.4.0"
   },
   {
-   "category": "Edit",
    "channel": "stable",
-   "description": "Chữ 3 lớp (chữ chính + 2 chữ phụ), 2 line sáng bay vào chạm chữ: rung khung, tách màu RGB, vỡ chữ. 8 mẫu: Gốc, Rơi đập + sóng, Glitch cắt lát, Ghép 2 nửa, Line 1 / Line 2 / Chữ chính 1 cú, Cả 3 lần. Chỉnh chữ, font, màu, line, glow, hạt sáng, thời điểm chạm trong Inspector.",
-   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-line-rung-text-1.0.1.zip",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-line-rung-text-1.0.2.zip",
    "install_contract": "ekk.package/1",
-   "kind": "drfx",
    "name": "EKK Line Rung Text",
    "platform": "macos",
-   "resolve_compatibility": "21+",
-   "sha256": "bf33a934d342b34e8b593dbce9a8214868e2814bfd2ee5aac86f7a65424cf4ff",
-   "size": 276073,
-   "thumbnail": {
-    "sha256": "3cd2e711dfafdda489f4f7a154a93fba1ff14c0c595bf7829fd3e19bc7238850",
-    "size": 38741,
-    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-line-rung-text-1.0.0.jpg"
-   },
+   "resolve_compatibility": "19+",
+   "sha256": "ab625d680bfab6eb1e16d2121cd0f48a6d6878e7f72f752438477b69e9f1863f",
+   "size": 226816,
    "tool_id": "ekk-line-rung-text",
-   "version": "1.0.1"
+   "version": "1.0.2"
   },
   {
    "category": "Edit",
