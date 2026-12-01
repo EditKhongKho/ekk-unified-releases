@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.2</title>
-      <sparkle:version>206</sparkle:version><sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.3</title>
+      <sparkle:version>207</sparkle:version><sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[EKK Unified 1.1.2 — EKK Hero Text Pack 2.4.0: thêm title EKK Hero Combo Ngang (16:9). Khi ứng dụng không tự cập nhật được vì đang chạy từ file DMG hoặc từ vị trí tạm của macOS, Cài đặt › Cập nhật giờ hướng dẫn rõ cách khắc phục thay vì chỉ báo mã lỗi.]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.2/EKK-Unified-1.1.2-206.zip" length="43300808" type="application/octet-stream" sparkle:edSignature="KunKPprVemtbeS5VGFavM2Ksk/zvb47brqs9YaHWTo+u0T8sI+BI0WTNfW2hrzUZBHcHrX+aN6kgguaANsyfBA=="/></item>
+      <description><![CDATA[EKK Unified 1.1.3 — Thư viện âm thanh: bấm ▶ nghe thử phát gần như ngay (trước có thể chờ 3–4 giây). Giữ Shift kéo ngang waveform để chọn IN→OUT, giữ Shift kéo xuống để thả đúng đoạn đó vào timeline DaVinci Resolve. Trong cửa sổ chỉnh nguồn: quét chuột chọn IN→OUT, cầm vùng đã chọn hoặc nút “Kéo vào timeline” để thả vào Resolve. Bấm vào ô tên âm thanh là mở waveform chỉnh nguồn. Thêm ảnh thẻ cho các tool mới.]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.3/EKK-Unified-1.1.3-207.zip" length="49251697" type="application/octet-stream" sparkle:edSignature="n5wo8e5c9mxIRPf3OiSAYjKXrMmrZlyNklqKbiMGR1lol0X/nOF5bqtv5jpvNMF9/3HyWCsFjEIbbBj5dhBUDA=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: F1S7E+70rvczyqyWKuvGIkZ5gOvR84e2rQ8dmXBkSu8myg+dqxj1zJFxtGmvi+si2vwMiy4V58Mh5G8cd9VqBw==
-length: 1066
+edSignature: h64WSueSefeGZ0ZYItaD2xqsyrKfSGT52Ynk4DsrsmPJmOvJMuh3pd4ODJNIwcT9915g3bJ8jWhFQ8jTDzsyBg==
+length: 1275
 -->
