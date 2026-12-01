@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:51:43Z",
+ "generated": "2026-12-01T16:09:26Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
@@ -257,7 +257,7 @@
   {
    "category": "Edit",
    "channel": "stable",
-   "description": "EKK Subject FX: 15 mẫu kéo thả trang Edit. 5 chuyển cảnh + 5 hiệu ứng tan thành chấm halftone / ô pixel, và 5 vệt sáng quét (Pixel Scan, Tile Reveal, Light Line, Glitch Scan, Duo Tile Wave) Hiện vào / Biến mất / Quét qua. Chọn Toàn khung hoặc Vùng hình ảnh. Mọi tỉ lệ khung. Resolve Studio 21.1+.",
+   "description": "15 mẫu kéo thả trang Edit: 5 chuyển cảnh + 5 hiệu ứng tan thành chấm halftone / ô pixel, 5 vệt sáng quét (Pixel Scan, Tile Reveal, Light Line, Glitch Scan, Duo Tile Wave) Hiện vào / Biến mất / Quét qua. Chọn Toàn khung hoặc Vùng hình ảnh. Mọi tỉ lệ khung. Resolve Studio 21.1+.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-subject-fx-1.0.0.zip",
    "install_contract": "ekk.package/1",
    "kind": "drfx",
