@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.3</title>
-      <sparkle:version>207</sparkle:version><sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.4</title>
+      <sparkle:version>208</sparkle:version><sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[EKK Unified 1.1.3 — Thư viện âm thanh: bấm ▶ nghe thử phát gần như ngay (trước có thể chờ 3–4 giây). Giữ Shift kéo ngang waveform để chọn IN→OUT, giữ Shift kéo xuống để thả đúng đoạn đó vào timeline DaVinci Resolve. Trong cửa sổ chỉnh nguồn: quét chuột chọn IN→OUT, cầm vùng đã chọn hoặc nút “Kéo vào timeline” để thả vào Resolve. Bấm vào ô tên âm thanh là mở waveform chỉnh nguồn. Thêm ảnh thẻ cho các tool mới.]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.3/EKK-Unified-1.1.3-207.zip" length="49251697" type="application/octet-stream" sparkle:edSignature="n5wo8e5c9mxIRPf3OiSAYjKXrMmrZlyNklqKbiMGR1lol0X/nOF5bqtv5jpvNMF9/3HyWCsFjEIbbBj5dhBUDA=="/></item>
+      <description><![CDATA[Cài hoặc cập nhật tool từ kho khi máy đã có file cùng tên (tự chép tay): app hỏi Sao lưu và thay thế thay vì báo lỗi. File cũ được sao lưu và trả lại khi gỡ tool.]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.4/EKK-Unified-1.1.4-208.zip" length="49255162" type="application/octet-stream" sparkle:edSignature="dDK/WgaiaK9pSFqnJLAr/zrj0mTOXSBkI6ms9Ka5ZFCNsMxNa3uPhn3lBrY+1HJsh6sJ5QFyu9zn9l3azhHaAA=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: h64WSueSefeGZ0ZYItaD2xqsyrKfSGT52Ynk4DsrsmPJmOvJMuh3pd4ODJNIwcT9915g3bJ8jWhFQ8jTDzsyBg==
-length: 1275
+edSignature: OK3hPlxcQGBX0LESa4hpzZGcQb5osCWyOCyqIVe0+wlbcW6rQdX4z11ggQR4qpxix3RHbfJkzEQN8PByyNE8AA==
+length: 953
 -->
