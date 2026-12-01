@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T19:27:47Z",
+ "generated": "2026-12-01T15:51:43Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
@@ -361,22 +361,22 @@
   {
    "category": "Effects + Titles / Edit Page",
    "channel": "stable",
-   "description": "11 mẫu chữ động, 22 template dọc 9:16 + ngang 16:9: Glass Card, Lens Swap, Viral Title + 4 biến thể Orbit/Frame/Scan/Pulse (nền trong suốt, có ô Nền tối), Pop, Light Burst, Glass Blinds, Glass Orbs. Chỉnh chữ, màu, font, kính lỏng trong Inspector. Có Chế độ nhẹ. Resolve 21+.",
-   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-pack-1.1.1.zip",
+   "description": "11 mẫu chữ động, 22 template dọc 9:16 + ngang 16:9: Glass Card, Lens Swap, Viral Title + 4 biến thể Orbit/Frame/Scan/Pulse, Pop, Light Burst, Glass Blinds, Glass Orbs. Bản 1.2 nhẹ hơn cho máy yếu (render nhanh ~1.1–1.5×); Chế độ nhẹ bỏ cả glow/hạt/kính/làm mờ. Resolve 21+.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-pack-1.2.0.zip",
    "install_contract": "ekk.package/1",
    "kind": "drfx",
    "name": "EKK Text Pack",
    "platform": "macos",
    "resolve_compatibility": "21+",
-   "sha256": "8f038be9ab1b46fdabf5585eac707c6f840331245f6a056c71e6410311f0d421",
-   "size": 1554922,
+   "sha256": "b6f1e882a99d1a262d82645d240ea9c601531263bd464e5d4933bfa1e5617e9c",
+   "size": 1145445,
    "thumbnail": {
-    "sha256": "e3ecb8ea93b1d2a46157d20a0d777595121c3fe8f6fdb9ac87bc998af9c47606",
-    "size": 104869,
-    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-pack-1.1.1.jpg"
+    "sha256": "ed08601f0cccff9d2c450c8112754189365a6c23b292262fc788c599d97306fd",
+    "size": 73686,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-pack-1.2.0.jpg"
    },
    "tool_id": "ekk-text-pack",
-   "version": "1.1.1"
+   "version": "1.2.0"
   },
   {
    "category": "Edit",
