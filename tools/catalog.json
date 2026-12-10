@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T16:09:26Z",
+ "generated": "2026-12-10T16:06:42Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
@@ -348,15 +348,15 @@
   },
   {
    "channel": "stable",
-   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-line-sang-1.1.0.zip",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-line-sang-1.1.1.zip",
    "install_contract": "ekk.package/1",
    "name": "EKK Text Line Sáng",
    "platform": "macos",
    "resolve_compatibility": "21+",
-   "sha256": "8fba054814a75853bcc3d0088a1ff12fae56c5a03cedcb605756f60b2447022c",
-   "size": 1150527,
+   "sha256": "603ee3fbd65c7428dd355b7c2587b5eaff55fd7bca32c737bdb28bed2d3d203b",
+   "size": 1154043,
    "tool_id": "ekk-text-line-sang",
-   "version": "1.1.0"
+   "version": "1.1.1"
   },
   {
    "category": "Effects + Titles / Edit Page",
