@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:06:42Z",
+ "generated": "2026-12-10T16:24:54Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
@@ -241,6 +241,26 @@
    },
    "tool_id": "ekk-rung-flash",
    "version": "1.0.2"
+  },
+  {
+   "category": "Edit",
+   "channel": "stable",
+   "description": "20 chuyển cảnh speed ramp kéo vào điểm cắt giữa 2 clip trên Edit page (Punch, Launch, Brake, Boom, Whip, Rocket, Turbo…). Chỉnh đồ thị vào / ra 8 kiểu, độ mạnh, điểm cắt, lấy đà, hạ chậm, nhoè chuyển động. Clip cần phần dư đầu/cuối. Resolve 21.1+.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-speed-ramp-0.3.0.zip",
+   "install_contract": "ekk.package/1",
+   "kind": "drfx",
+   "name": "EKK Speed Ramp",
+   "platform": "macos",
+   "resolve_compatibility": "21.1+",
+   "sha256": "6695ba8759cca9bcc0a0575d60e5794aaa930b70c8c0385aa32d7a84d8d9bdc6",
+   "size": 335166,
+   "thumbnail": {
+    "sha256": "56fe125e918d462b199269a2f6a1221ce0062bcb699f15553227a453238fae31",
+    "size": 56105,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-speed-ramp-0.3.0.jpg"
+   },
+   "tool_id": "ekk-speed-ramp",
+   "version": "0.3.0"
   },
   {
    "channel": "stable",
