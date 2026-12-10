@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.5</title>
-      <sparkle:version>209</sparkle:version><sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.6</title>
+      <sparkle:version>210</sparkle:version><sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Sửa lỗi cài công cụ: khi máy đã có sẵn file cùng tên (chép tay), hộp Cài đặt giờ có nút "Sao lưu và thay thế" — file cũ được sao lưu rồi cài bản chuẩn, không còn bị kẹt.]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.5/EKK-Unified-1.1.5-209.zip" length="49255489" type="application/octet-stream" sparkle:edSignature="KnzNe4WvKcjSgkbr9bWjG/0feUDY3JvpBhht4rmAQsWP7PoSsayI3/9zDctkUaqC8gB1DARj+kfRsU0munajBg=="/></item>
+      <description><![CDATA[Sửa lỗi: công cụ báo "Lỗi cài đặt" giờ có lại nút "Cài đặt" để cài lại ngay, không còn bị kẹt.]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.6/EKK-Unified-1.1.6-210.zip" length="49255517" type="application/octet-stream" sparkle:edSignature="yBGqv3BOLAwHD8jIa9KhSP42i1LVlPz0w9uBP/EviaR2x/4c2TnUYc+WxR9EUWfQhW0wjx6KdNI0O3yjlAUQDA=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: r/WMriBloovNF+kbI7/okmxFAFrXtIvZGdT4ZSTCw8DUOTToi0p/zMY0k/WdwitlDFfhlMdkhmLISGCyQkNQAg==
-length: 971
+edSignature: QEgF8ThyEzkUXmMxR/ZyRx+Cw15rNVk1s8ZzObmmEV3Nq+DkORFE2baCdQltZMVCqQ8IEqUA2HtcWo/xHLd8AQ==
+length: 880
 -->
