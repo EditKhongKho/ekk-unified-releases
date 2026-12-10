@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:24:54Z",
+ "generated": "2026-12-10T16:31:14Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
@@ -376,7 +376,15 @@
    "sha256": "603ee3fbd65c7428dd355b7c2587b5eaff55fd7bca32c737bdb28bed2d3d203b",
    "size": 1154043,
    "tool_id": "ekk-text-line-sang",
-   "version": "1.1.1"
+   "version": "1.1.1",
+   "category": "Edit",
+   "kind": "drfx",
+   "description": "Mở đầu vuốt chữ (5 kiểu), vệt sáng nhọn 2 đầu có glow + gradient, hạt sáng, 4 ảnh bay ra theo vệt sáng (PNG/JPG). Có Đảo ngược, Tốc độ, Độ trễ. 3 mẫu: Dọc 9:16, Ngang FHD, Ngang 4K. Mới 1.1.1: nút Sửa ảnh đen đổi ảnh HEIC/WebP (iPhone) sang JPG để ảnh hiện đúng.",
+   "thumbnail": {
+    "sha256": "61e0251ab0f2b36ab98cd9f72179b528be306bf0bc2ef979a21c25690e912deb",
+    "size": 60199,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-line-sang-1.1.1.jpg"
+   }
   },
   {
    "category": "Effects + Titles / Edit Page",
