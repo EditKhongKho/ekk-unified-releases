@@ -1,66 +1,66 @@
 {
- "generated": "2026-12-10T17:21:27Z",
+ "generated": "2026-12-10T19:12:21Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
+   "category": "Fusion",
    "channel": "stable",
+   "description": "Modifier cho Fusion: chuột phải một thông số số › Modify With › EKK Transform Animation để tạo animation vào / ra và chỉnh easing ngay trong Inspector. Dùng được trên Resolve 20 và 21.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekh-anim-curve-1.1.8-r2.zip",
    "install_contract": "ekk.package/1",
+   "kind": "fuse",
    "name": "EKH Anim Curve",
    "platform": "macos",
    "resolve_compatibility": "19+",
    "sha256": "723829be9071a91121e1869a28143710191a1508aa01902350bd64498963bcc5",
    "size": 10112,
-   "tool_id": "ekh-anim-curve",
-   "version": "1.1.8",
-   "kind": "fuse",
-   "category": "Fusion",
-   "description": "Modifier cho Fusion: chuột phải một thông số số › Modify With › EKK Transform Animation để tạo animation vào / ra và chỉnh easing ngay trong Inspector. Dùng được trên Resolve 20 và 21.",
    "thumbnail": {
     "sha256": "df524c8501eeaa05d1d65f32cbe338c515aa7c0c463b8e7ce690888c6fe5ed69",
     "size": 101359,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekh-anim-curve-1.1.8.jpg"
-   }
+   },
+   "tool_id": "ekh-anim-curve",
+   "version": "1.1.8"
   },
   {
+   "category": "Fusion",
    "channel": "stable",
+   "description": "Macro Fusion (Add Tool › Macros): bấm Detect Animation để nhận animation trong comp rồi tự giãn keyframe theo độ dài clip; chọn Mode và Minimum Hold (frame). Có nút Website / YouTube.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-auto-keyframe-stretcher-1.2.2-r2.zip",
    "install_contract": "ekk.package/1",
+   "kind": "setting",
    "name": "EKK Auto Keyframe Stretcher",
    "platform": "macos",
    "resolve_compatibility": "19+",
    "sha256": "d4c6e4f31b0f89c1101b37951fcd5132b10cc17c464fe3a48b472420447a9af0",
    "size": 13449,
-   "tool_id": "ekk-auto-keyframe-stretcher",
-   "version": "1.2.2",
-   "kind": "setting",
-   "category": "Fusion",
-   "description": "Macro Fusion (Add Tool › Macros): bấm Detect Animation để nhận animation trong comp rồi tự giãn keyframe theo độ dài clip; chọn Mode và Minimum Hold (frame). Có nút Website / YouTube.",
    "thumbnail": {
     "sha256": "a94fdf549b01adc0ec67cf3f9b125e4a0988eb955f1f195e18da368f10156afd",
     "size": 102584,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-auto-keyframe-stretcher-1.2.2.jpg"
-   }
+   },
+   "tool_id": "ekk-auto-keyframe-stretcher",
+   "version": "1.2.2"
   },
   {
+   "category": "Fusion",
    "channel": "stable",
+   "description": "Fuse tạo nền trên trang Fusion: nền màu đơn, gradient và 4 góc màu, chỉnh trực tiếp trong Inspector. Thêm bằng Shift + Space › EKK Background.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-background-2.0.1-r2.zip",
    "install_contract": "ekk.package/1",
+   "kind": "fuse",
    "name": "EKK Background",
    "platform": "macos",
    "resolve_compatibility": "19+",
    "sha256": "a32aab70d3744c4fd3ce8486be36111f48244195e4ab8b0a808196c2681603a6",
    "size": 24503,
-   "tool_id": "ekk-background",
-   "version": "2.0.1",
-   "kind": "fuse",
-   "category": "Fusion",
-   "description": "Fuse tạo nền trên trang Fusion: nền màu đơn, gradient và 4 góc màu, chỉnh trực tiếp trong Inspector. Thêm bằng Shift + Space › EKK Background.",
    "thumbnail": {
     "sha256": "2c0ed7a122d6592027e4fbf9f2e75df48d0bfa1d0d134e33f40c3df9dfc2ccb7",
     "size": 98069,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-background-2.0.1.jpg"
-   }
+   },
+   "tool_id": "ekk-background",
+   "version": "2.0.1"
   },
   {
    "category": "Edit",
@@ -103,24 +103,24 @@
    "version": "1.0.0"
   },
   {
+   "category": "Edit",
    "channel": "stable",
+   "description": "Carousel ảnh 3D trên trang Edit: 4 chế độ cũ (Cylinder, Hexagon, ngang, dọc) và 22 mẫu mới (vòng, quạt, xoắn ốc, trụ, hầm, tường, quả cầu…), 1–14 ảnh, chuyển động Liên tục hoặc Bước–Dừng, phản chiếu, bo góc. Workspace › Scripts › Edit › EKK XOAY 3D.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-carousel-builder-1.1.0.zip",
    "install_contract": "ekk.package/1",
+   "kind": "lua",
    "name": "EKK XOAY 3D",
    "platform": "macos",
    "resolve_compatibility": "21.1+",
    "sha256": "7f628cd34744b57c0d92b3337c3e4f55b0cfef21193da08c3c4d5e974d1e2bca",
    "size": 135973,
-   "tool_id": "ekk-carousel-builder",
-   "version": "1.1.0",
-   "kind": "lua",
-   "category": "Edit",
-   "description": "Carousel ảnh 3D trên trang Edit: 4 chế độ cũ (Cylinder, Hexagon, ngang, dọc) và 22 mẫu mới (vòng, quạt, xoắn ốc, trụ, hầm, tường, quả cầu…), 1–14 ảnh, chuyển động Liên tục hoặc Bước–Dừng, phản chiếu, bo góc. Workspace › Scripts › Edit › EKK XOAY 3D.",
    "thumbnail": {
     "sha256": "08fb9d1f5db72b3792edf88d219e1465dd14e2a09e0abfb4ed1a5696a153616e",
     "size": 237206,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-carousel-builder-1.1.0.jpg"
-   }
+   },
+   "tool_id": "ekk-carousel-builder",
+   "version": "1.1.0"
   },
   {
    "category": "Edit",
@@ -143,44 +143,44 @@
    "version": "1.4.0"
   },
   {
+   "category": "Edit",
    "channel": "stable",
+   "description": "Effect trang Edit: hiện hình theo lưới ô (Fusion macro). Kéo EKK Reveal 1.0 từ Effects Library lên clip rồi chỉnh trong Inspector.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-grid-reveal-1.1.1.zip",
    "install_contract": "ekk.package/1",
+   "kind": "setting",
    "name": "EKK Grid Reveal",
    "platform": "macos",
    "resolve_compatibility": "19+",
    "sha256": "601776ecf63eb8179e1c751472defbb2cd93e3d01e4c0ad2a24c3207d8dc417f",
    "size": 14739,
-   "tool_id": "ekk-grid-reveal",
-   "version": "1.1.1",
-   "kind": "setting",
-   "category": "Edit",
-   "description": "Effect trang Edit: hiện hình theo lưới ô (Fusion macro). Kéo EKK Reveal 1.0 từ Effects Library lên clip rồi chỉnh trong Inspector.",
    "thumbnail": {
     "sha256": "9be994062c14af1a4c7586f874dba43773a62f243f22055eace2423ac68a8662",
     "size": 53234,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-grid-reveal-1.1.1.jpg"
-   }
+   },
+   "tool_id": "ekk-grid-reveal",
+   "version": "1.1.1"
   },
   {
+   "category": "Edit",
    "channel": "stable",
+   "description": "3 title chữ nổi bật: Hero Combo (chữ trượt vào có hạt sáng, nổ bụp, chữ phụ, bong bóng icon), Hero Combo Ngang (Full HD + 4K) và Stack Pop (3 dòng chữ bật lên). Sửa chữ, icon, tốc độ, độ đàn hồi, motion blur trong Inspector. Cần font Inter.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-hero-text-pack-2.4.0.zip",
    "install_contract": "ekk.package/1",
+   "kind": "drfx",
    "name": "EKK Hero Text Pack",
    "platform": "macos",
    "resolve_compatibility": "21.1+",
    "sha256": "31e2bd44775f35f49518efba15ddbd750fa5594bb0bc0981e8f8823544c369c0",
    "size": 330555,
-   "tool_id": "ekk-hero-text-pack",
-   "version": "2.4.0",
-   "kind": "drfx",
-   "category": "Edit",
-   "description": "3 title chữ nổi bật: Hero Combo (chữ trượt vào có hạt sáng, nổ bụp, chữ phụ, bong bóng icon), Hero Combo Ngang (Full HD + 4K) và Stack Pop (3 dòng chữ bật lên). Sửa chữ, icon, tốc độ, độ đàn hồi, motion blur trong Inspector. Cần font Inter.",
    "thumbnail": {
     "sha256": "9e7e2071df0ea09a996bfb16f5e93dd81aa05dd4b251f486eb836b8c48dc028e",
     "size": 67888,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-hero-text-pack-2.4.0.jpg"
-   }
+   },
+   "tool_id": "ekk-hero-text-pack",
+   "version": "2.4.0"
   },
   {
    "category": "Edit",
@@ -223,64 +223,64 @@
    "version": "2.4.3"
   },
   {
+   "category": "Fusion",
    "channel": "stable",
+   "description": "Lõi của EKK Line Sáng: node neon / kiếm ánh sáng trên trang Fusion (Two Points, Ring, Shape, Polygon tự vẽ, nét thon 2 đầu, Wipe, chuyển cảnh, Mask), 6 Look giao diện Đơn giản, GPU Metal. Bắt buộc cho thẻ EKK Line Sáng.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-line-sang-core-2.5.2.zip",
    "install_contract": "ekk.package/1",
+   "kind": "fuse",
    "name": "EKK Line Sáng – Lõi",
    "platform": "macos",
    "resolve_compatibility": "19+",
    "sha256": "5dda4127b3bc7f7b812758b7daf42cb4c40f5af879ec0cb1a0045af9b6921a7f",
    "size": 912883,
-   "tool_id": "ekk-line-sang-core",
-   "version": "2.5.2",
-   "kind": "fuse",
-   "category": "Fusion",
-   "description": "Lõi của EKK Line Sáng: node neon / kiếm ánh sáng trên trang Fusion (Two Points, Ring, Shape, Polygon tự vẽ, nét thon 2 đầu, Wipe, chuyển cảnh, Mask), 6 Look giao diện Đơn giản, GPU Metal. Bắt buộc cho thẻ EKK Line Sáng.",
    "thumbnail": {
     "sha256": "969a940f1c89e932942d9c6ee658c127e950531db37d0125a120860c98fc8aaf",
     "size": 127748,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-line-sang-core-2.5.2.jpg"
-   }
+   },
+   "tool_id": "ekk-line-sang-core",
+   "version": "2.5.2"
   },
   {
+   "category": "Fusion",
    "channel": "stable",
+   "description": "Script hỗ trợ Magic Mask trong Fusion: chạy từ Workspace › Scripts › EKK Magic Mask, gọi được từ trang Edit hoặc Fusion và tự chuyển sang Fusion.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-magic-mask-1.0.0.zip",
    "install_contract": "ekk.package/1",
+   "kind": "lua",
    "name": "EKK Magic Mask",
    "platform": "macos",
    "resolve_compatibility": "19+",
    "sha256": "6c86e27bce9669dbd6f83f388c6779041eb9892be1a956a982f4ee053598943b",
    "size": 4938,
-   "tool_id": "ekk-magic-mask",
-   "version": "1.0.0",
-   "kind": "lua",
-   "category": "Fusion",
-   "description": "Script hỗ trợ Magic Mask trong Fusion: chạy từ Workspace › Scripts › EKK Magic Mask, gọi được từ trang Edit hoặc Fusion và tự chuyển sang Fusion.",
    "thumbnail": {
     "sha256": "01b1b330ff4f713328b4f8d3c4ea90f4bbbed8e21319edd2cba945a825a548f2",
     "size": 206703,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-magic-mask-1.0.0.jpg"
-   }
+   },
+   "tool_id": "ekk-magic-mask",
+   "version": "1.0.0"
   },
   {
+   "category": "Fusion",
    "channel": "stable",
+   "description": "Macro Fusion (Add Tool › Macros): animation vào / ra cho lớp chồng gồm góc xoay và độ mờ, easing riêng cho vào và ra, motion blur, chọn khung bắt đầu / kết thúc.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-merge-animation-1.0.1-r2.zip",
    "install_contract": "ekk.package/1",
+   "kind": "setting",
    "name": "EKK Merge Animation",
    "platform": "macos",
    "resolve_compatibility": "19+",
    "sha256": "94d03e222e5eb4418feea16cf8f9c04b98d0a3c62f2ee564724d812dd4cf262b",
    "size": 6933,
-   "tool_id": "ekk-merge-animation",
-   "version": "1.0.1",
-   "kind": "setting",
-   "category": "Fusion",
-   "description": "Macro Fusion (Add Tool › Macros): animation vào / ra cho lớp chồng gồm góc xoay và độ mờ, easing riêng cho vào và ra, motion blur, chọn khung bắt đầu / kết thúc.",
    "thumbnail": {
     "sha256": "9add9b7b208a4fb9a4dd8f51e2d6aa23a7c6c140c5cfa1d58d591a77e171895a",
     "size": 107467,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-merge-animation-1.0.1.jpg"
-   }
+   },
+   "tool_id": "ekk-merge-animation",
+   "version": "1.0.1"
   },
   {
    "category": "Edit",
@@ -303,24 +303,24 @@
    "version": "1.0.0"
   },
   {
+   "category": "Edit",
    "channel": "stable",
+   "description": "Cuộn góc tấm thẻ (PNG, Text+, clip nền trong suốt) rồi bay khỏi khung, có mặt sau và bóng đổ. 10 kiểu bay (Cuộn bay, Gió thổi, Rơi, Lật trang, Xoáy, Gập đôi…), tự chạy không cần keyframe, gấp góc 2/3/4 nhịp, tốc độ 0.5x–4x.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-page-curl-1.7.1.zip",
    "install_contract": "ekk.package/1",
+   "kind": "drfx",
    "name": "EKK Page Curl",
    "platform": "macos",
    "resolve_compatibility": "19+",
    "sha256": "f75f923880857cc075278de8ca01d07e450ebff8dc9c0b656eaddb67964ec3d0",
    "size": 120779,
-   "tool_id": "ekk-page-curl",
-   "version": "1.7.1",
-   "kind": "drfx",
-   "category": "Edit",
-   "description": "Cuộn góc tấm thẻ (PNG, Text+, clip nền trong suốt) rồi bay khỏi khung, có mặt sau và bóng đổ. 10 kiểu bay (Cuộn bay, Gió thổi, Rơi, Lật trang, Xoáy, Gập đôi…), tự chạy không cần keyframe, gấp góc 2/3/4 nhịp, tốc độ 0.5x–4x.",
    "thumbnail": {
     "sha256": "fe48ca1a627b9197e8b09ba17b0662f1db7de9b2f072c62d5afe026f9d59e72d",
     "size": 79073,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-page-curl-1.7.1.jpg"
-   }
+   },
+   "tool_id": "ekk-page-curl",
+   "version": "1.7.1"
   },
   {
    "category": "Edit",
@@ -363,24 +363,24 @@
    "version": "0.3.0"
   },
   {
+   "category": "Edit",
    "channel": "stable",
+   "description": "Script trang Edit: tạo độ trễ so le giữa các clip đang chọn theo số frame, hợp với ảnh, Text+ và Fusion Title xếp trên nhiều track. Giữ nguyên thời lượng, hiệu ứng và Fusion comp của clip. Workspace › Scripts › EditKhongKho_Stagger.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-stagger-1.2.1-r2.zip",
    "install_contract": "ekk.package/1",
+   "kind": "lua",
    "name": "EKK Stagger Clips",
    "platform": "macos",
    "resolve_compatibility": "19+",
    "sha256": "a2f04810edfdd98b535f501eda62d48b712ee4943d6cfae2a6ddc3df74c7d099",
    "size": 11494,
-   "tool_id": "ekk-stagger",
-   "version": "1.2.1",
-   "kind": "lua",
-   "category": "Edit",
-   "description": "Script trang Edit: tạo độ trễ so le giữa các clip đang chọn theo số frame, hợp với ảnh, Text+ và Fusion Title xếp trên nhiều track. Giữ nguyên thời lượng, hiệu ứng và Fusion comp của clip. Workspace › Scripts › EditKhongKho_Stagger.",
    "thumbnail": {
     "sha256": "83ae7d638e134a247cf9e024313f14de0d3d258b78fe6b48a9f6d6fdfef11f15",
     "size": 100058,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-stagger-1.2.1.jpg"
-   }
+   },
+   "tool_id": "ekk-stagger",
+   "version": "1.2.1"
   },
   {
    "category": "Edit",
@@ -463,44 +463,44 @@
    "version": "1.5.1"
   },
   {
+   "category": "Fusion",
    "channel": "stable",
+   "description": "Hiệu ứng chữ nảy (Text Bounce) cho Fusion: chạy từ Workspace › Scripts › Comp › EKK Text Bounce, có module đi kèm.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-bounce-1.0.0.zip",
    "install_contract": "ekk.package/1",
+   "kind": "lua",
    "name": "EKK Text Bounce",
    "platform": "macos",
    "resolve_compatibility": "19+",
    "sha256": "68af59b45b0450faab2cc8eab2fcfe62d809d9aa7109a79c0d83e3c99e4cfb4d",
    "size": 41620,
-   "tool_id": "ekk-text-bounce",
-   "version": "1.0.0",
-   "kind": "lua",
-   "category": "Fusion",
-   "description": "Hiệu ứng chữ nảy (Text Bounce) cho Fusion: chạy từ Workspace › Scripts › Comp › EKK Text Bounce, có module đi kèm.",
    "thumbnail": {
     "sha256": "0758346fc054c6c123a27ec747daba7fdb1f0aa05a636e2293ef770287481c0a",
     "size": 55263,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-bounce-1.0.0.jpg"
-   }
+   },
+   "tool_id": "ekk-text-bounce",
+   "version": "1.0.0"
   },
   {
+   "category": "Edit",
    "channel": "stable",
-   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-line-sang-1.1.1.zip",
+   "description": "Mở đầu vuốt chữ (5 kiểu), vệt sáng nhọn 2 đầu có glow + gradient, hạt sáng, 4 ảnh bay ra theo vệt sáng (PNG/JPG). Có Đảo ngược, Tốc độ, Độ trễ. 2 mẫu: Dọc 9:16 và Ngang (dùng cho cả Full HD và 4K). Mới 1.2.0: nút \"Ảnh bị đen? Bấm để sửa\" sửa ảnh tên có dấu kèm số, HEIC/WebP/AVIF.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-line-sang-1.2.0.zip",
    "install_contract": "ekk.package/1",
+   "kind": "drfx",
    "name": "EKK Text Line Sáng",
    "platform": "macos",
    "resolve_compatibility": "21+",
-   "sha256": "603ee3fbd65c7428dd355b7c2587b5eaff55fd7bca32c737bdb28bed2d3d203b",
-   "size": 1154043,
-   "tool_id": "ekk-text-line-sang",
-   "version": "1.1.1",
-   "category": "Edit",
-   "kind": "drfx",
-   "description": "Mở đầu vuốt chữ (5 kiểu), vệt sáng nhọn 2 đầu có glow + gradient, hạt sáng, 4 ảnh bay ra theo vệt sáng (PNG/JPG). Có Đảo ngược, Tốc độ, Độ trễ. 3 mẫu: Dọc 9:16, Ngang FHD, Ngang 4K. Mới 1.1.1: nút Sửa ảnh đen đổi ảnh HEIC/WebP (iPhone) sang JPG để ảnh hiện đúng.",
+   "sha256": "c62d33e04726d0ed88163b28352a3b38bceed265f31b001da89da4045b1447bd",
+   "size": 909722,
    "thumbnail": {
     "sha256": "61e0251ab0f2b36ab98cd9f72179b528be306bf0bc2ef979a21c25690e912deb",
     "size": 60199,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-line-sang-1.1.1.jpg"
-   }
+   },
+   "tool_id": "ekk-text-line-sang",
+   "version": "1.2.0"
   },
   {
    "category": "Edit",
@@ -543,24 +543,24 @@
    "version": "1.0.2"
   },
   {
+   "category": "Edit",
    "channel": "stable",
+   "description": "Script trang Edit: căn chỉnh và chia đều vị trí clip đang chọn, căn Text+ (trái / giữa / phải, dàn đều), đồng bộ cỡ chữ, đổi kiểu chữ tiếng Việt giữ dấu (aa, Aa, AA), sao chép style Text+ rồi dán theo track hoặc màu clip.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-timeline-tools-3.0.8-r2.zip",
    "install_contract": "ekk.package/1",
+   "kind": "lua",
    "name": "EKK Timeline Tools",
    "platform": "macos",
    "resolve_compatibility": "19+",
    "sha256": "044fa5f9a44c20f597f5718d25c6423b10bec492bb103ab66d7d5043a89b9e57",
    "size": 52145,
-   "tool_id": "ekk-timeline-tools",
-   "version": "3.0.8",
-   "kind": "lua",
-   "category": "Edit",
-   "description": "Script trang Edit: căn chỉnh và chia đều vị trí clip đang chọn, căn Text+ (trái / giữa / phải, dàn đều), đồng bộ cỡ chữ, đổi kiểu chữ tiếng Việt giữ dấu (aa, Aa, AA), sao chép style Text+ rồi dán theo track hoặc màu clip.",
    "thumbnail": {
     "sha256": "4232a5d4e757e358369e64b38931c0a3d66ae439a8fd42b5e09ad810535039b3",
     "size": 133728,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-timeline-tools-3.0.8.jpg"
-   }
+   },
+   "tool_id": "ekk-timeline-tools",
+   "version": "3.0.8"
   }
  ]
 }
