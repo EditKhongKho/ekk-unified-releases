@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:41:07Z",
+ "generated": "2026-12-10T17:21:27Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
@@ -281,6 +281,26 @@
     "size": 107467,
     "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-merge-animation-1.0.1.jpg"
    }
+  },
+  {
+   "category": "Edit",
+   "channel": "stable",
+   "description": "52 hiệu ứng chuyển động kéo thả lên clip trên Edit page: Vào (In), Lặp (Float, Orbit, Pulse, Shake), Ra (Out), Camera và EKK Motion Stack gộp Vào + Lặp + Ra trên 1 clip. Chỉnh cường độ, độ dài, easing, độ nảy, motion blur. Tự theo độ dài clip, nhẹ cho máy yếu. Resolve 21.1+.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-motion-presets-1.0.0.zip",
+   "install_contract": "ekk.package/1",
+   "kind": "drfx",
+   "name": "EKK Motion Presets",
+   "platform": "macos",
+   "resolve_compatibility": "21.1+",
+   "sha256": "ae523e03c99666162684a427d7d666496ff2c2f23251bf8ec025d458e195f935",
+   "size": 510597,
+   "thumbnail": {
+    "sha256": "28118694d465728c5bc5f1353f6ec9154b7da6b5d6d9b56878ae0105f6278949",
+    "size": 69724,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-motion-presets-1.0.0.jpg"
+   },
+   "tool_id": "ekk-motion-presets",
+   "version": "1.0.0"
   },
   {
    "channel": "stable",
