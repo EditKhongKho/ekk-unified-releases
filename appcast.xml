@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.6</title>
-      <sparkle:version>210</sparkle:version><sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.7</title>
+      <sparkle:version>211</sparkle:version><sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Sửa lỗi: công cụ báo "Lỗi cài đặt" giờ có lại nút "Cài đặt" để cài lại ngay, không còn bị kẹt.]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.6/EKK-Unified-1.1.6-210.zip" length="49255517" type="application/octet-stream" sparkle:edSignature="yBGqv3BOLAwHD8jIa9KhSP42i1LVlPz0w9uBP/EviaR2x/4c2TnUYc+WxR9EUWfQhW0wjx6KdNI0O3yjlAUQDA=="/></item>
+      <description><![CDATA[Mới: EKK Sound Vibe — kéo điểm trên bảng 4 góc để trộn hiệu ứng cho một âm thanh, đổi cao độ giữ nguyên độ dài, phát ngược, cắt và fade ngay trên sóng âm, tạo 5 biến thể khác nhau, rồi thêm thẳng vào timeline tại playhead (bấm liên tiếp hoặc ⌘↵). Audio FX thêm: Phân loại & Xếp track (nhận loại Giọng / Nhạc nền / Sound / Âm thanh môi trường, tô màu clip, xếp về đúng track); Fade theo số frame cho clip đang chọn, cả track hoặc cả timeline; Ducking tự hạ nhạc nền, sound, âm môi trường đúng đoạn chồng lên giọng nói, gỡ lại được; Đo & cân âm lượng theo chuẩn EBU R128, hoàn tác được (cần DaVinci Resolve 21.1 trở lên); preset Chuẩn hoá âm lượng (-14 LUFS).]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.7/EKK-Unified-1.1.7-211.zip" length="49536743" type="application/octet-stream" sparkle:edSignature="oFaRT3ZPh4JA7ZDWnftganEKSXOH5di+XsSlZ4CzOS98R3CZ5CIpi0lOQlpM6K7JiTLFLz3pd13p7zVrHuSKDA=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: QEgF8ThyEzkUXmMxR/ZyRx+Cw15rNVk1s8ZzObmmEV3Nq+DkORFE2baCdQltZMVCqQ8IEqUA2HtcWo/xHLd8AQ==
-length: 880
+edSignature: yyLCPJNRyVYkEjeZKxp2lH7ZQK7rz/0DBwIvtJwjoinBylwAXEnRdnfm2Wjw1cqmoFv2tKd3kUj6KPYbPM6oDg==
+length: 1578
 -->
