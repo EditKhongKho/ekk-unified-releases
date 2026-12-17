@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:12:21Z",
+ "generated": "2026-12-17T16:09:15Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
@@ -561,6 +561,26 @@
    },
    "tool_id": "ekk-timeline-tools",
    "version": "3.0.8"
+  },
+  {
+   "category": "Edit",
+   "channel": "stable",
+   "description": "18 chuyển cảnh kéo vào điểm cắt: lia nhanh + chớp sáng + style (Âm bản, Đen trắng, RGB Split, Slice, Echo, Flash Viral…). Kèm 6 effect Aftershock (Slam, Nhún 3D, Jelly, Drop, Earthquake, Recoil) cho clip sau cắt nhún + rung. Inspector tiếng Việt, chạy timeline dọc. Resolve 21.1+.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-whip-flash-1.0.0.zip",
+   "install_contract": "ekk.package/1",
+   "kind": "drfx",
+   "name": "EKK Whip Flash",
+   "platform": "macos",
+   "resolve_compatibility": "21.1+",
+   "sha256": "b16f5699ad246d2138643d9cbba34a14569d72c57ede3817faf75c8544e9046c",
+   "size": 360931,
+   "thumbnail": {
+    "sha256": "dc3e7469a911ef1dd5d124fbdeabeb52b90f8ca69c3c63f092a22c54c0439e8b",
+    "size": 102015,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-whip-flash-1.0.0.jpg"
+   },
+   "tool_id": "ekk-whip-flash",
+   "version": "1.0.0"
   }
  ]
 }
