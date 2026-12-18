@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.8</title>
-      <sparkle:version>212</sparkle:version><sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.9</title>
+      <sparkle:version>213</sparkle:version><sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[• Media Auto: tạo Proxy nhanh hơn khoảng 2,5 lần (dùng tăng tốc phần cứng của Mac)
-• Lọc và chép file an toàn hơn: không bao giờ ghi đè file khác trùng tên, một file lỗi không làm hỏng cả lần quét
-• Overlay nhận đúng video nền trong suốt
-• Sửa lỗi bấm đúp ở một số nút và vài lỗi ổn định khác]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.8/EKK-Unified-1.1.8-212.zip" length="49731258" type="application/octet-stream" sparkle:edSignature="rL8SwigSxaz56faXY2APJQjGGxSQ/4bLfwiycucd9kJ7Kd/U5jGQpsZuTbMHcVl+J1qaJpV47M3h2M14qzFfAQ=="/></item>
+      <description><![CDATA[• Sound Vibe: thêm âm vào timeline nhanh hơn gấp đôi
+• Sound Vibe: nút Tự phát cạnh Lặp — chọn âm mới là tự nghe thử (bật/tắt được, app nhớ lựa chọn)
+• Gồm mọi cải tiến của bản 1.1.8 (Proxy nhanh hơn, lọc file an toàn hơn, sửa lỗi ổn định)]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.9/EKK-Unified-1.1.9-213.zip" length="49741747" type="application/octet-stream" sparkle:edSignature="i0E6DxpHK6ajCTwThcBhNHgtey13SwWIGNmFfFzWy8mAY0TEd11bafguJn3qaqd5rwWaZDfUPzifSpoKxciHBQ=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: MNfH1gyY+qpQVwJZ0ANc4wkZ9MyK2/sSMisH653I+dqWi85hjDHQZFcqAbN0plEGZeIK2LDPgNtS9sAWfm1BCg==
-length: 1127
+edSignature: gPEe7FbK1O+p8INBfC2mh888BlnYfG9J5JJ3ScOOCq16LANYbn72pa1YeMu852Y216w9NlwjSV+4t11jhaP4DA==
+length: 1063
 -->
