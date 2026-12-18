@@ -1,14 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.7</title>
-      <sparkle:version>211</sparkle:version><sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.8</title>
+      <sparkle:version>212</sparkle:version><sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Mới: EKK Sound Vibe — kéo điểm trên bảng 4 góc để trộn hiệu ứng cho một âm thanh, đổi cao độ giữ nguyên độ dài, phát ngược, cắt và fade ngay trên sóng âm, tạo 5 biến thể khác nhau, rồi thêm thẳng vào timeline tại playhead (bấm liên tiếp hoặc ⌘↵). Audio FX thêm: Phân loại & Xếp track (nhận loại Giọng / Nhạc nền / Sound / Âm thanh môi trường, tô màu clip, xếp về đúng track); Fade theo số frame cho clip đang chọn, cả track hoặc cả timeline; Ducking tự hạ nhạc nền, sound, âm môi trường đúng đoạn chồng lên giọng nói, gỡ lại được; Đo & cân âm lượng theo chuẩn EBU R128, hoàn tác được (cần DaVinci Resolve 21.1 trở lên); preset Chuẩn hoá âm lượng (-14 LUFS).]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.7/EKK-Unified-1.1.7-211.zip" length="49536743" type="application/octet-stream" sparkle:edSignature="oFaRT3ZPh4JA7ZDWnftganEKSXOH5di+XsSlZ4CzOS98R3CZ5CIpi0lOQlpM6K7JiTLFLz3pd13p7zVrHuSKDA=="/></item>
+      <description><![CDATA[• Media Auto: tạo Proxy nhanh hơn khoảng 2,5 lần (dùng tăng tốc phần cứng của Mac)
+• Lọc và chép file an toàn hơn: không bao giờ ghi đè file khác trùng tên, một file lỗi không làm hỏng cả lần quét
+• Overlay nhận đúng video nền trong suốt
+• Sửa lỗi bấm đúp ở một số nút và vài lỗi ổn định khác]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.8/EKK-Unified-1.1.8-212.zip" length="49731258" type="application/octet-stream" sparkle:edSignature="rL8SwigSxaz56faXY2APJQjGGxSQ/4bLfwiycucd9kJ7Kd/U5jGQpsZuTbMHcVl+J1qaJpV47M3h2M14qzFfAQ=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: yyLCPJNRyVYkEjeZKxp2lH7ZQK7rz/0DBwIvtJwjoinBylwAXEnRdnfm2Wjw1cqmoFv2tKd3kUj6KPYbPM6oDg==
-length: 1578
+edSignature: MNfH1gyY+qpQVwJZ0ANc4wkZ9MyK2/sSMisH653I+dqWi85hjDHQZFcqAbN0plEGZeIK2LDPgNtS9sAWfm1BCg==
+length: 1127
 -->
