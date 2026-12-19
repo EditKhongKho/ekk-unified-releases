@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:09:15Z",
+ "generated": "2026-12-19T15:19:27Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
@@ -185,6 +185,36 @@
   {
    "category": "Edit",
    "channel": "stable",
+   "description": "Thả lên clip logo/ảnh là clip thành hologram. Bảng màu Cyan, Xanh Matrix, Cam cảnh báo, Tím neon, Đỏ, Tuỳ chỉnh. Kiểu xuất hiện Bay lên, Mở dọc, Chớp glitch, Lật 3D. Scanline, nhiễu, lệch RGB, tia toả hoặc nón chiếu, khung chữ nhật/vuông/tròn/tam giác. Resolve 21.1+.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-hologram-1.0.0.zip",
+   "install_contract": "ekk.package/1",
+   "kind": "drfx",
+   "name": "EKK Hologram",
+   "platform": "macos",
+   "resolve_compatibility": "21.1+",
+   "sha256": "c510ea92c043c5b95002ba69551f326b6857647aa81b1c61b890acf0475ba20e",
+   "size": 12475,
+   "tool_id": "ekk-hologram",
+   "version": "1.0.0"
+  },
+  {
+   "category": "Edit",
+   "channel": "stable",
+   "description": "Hologram bám theo vật chuyển động: logo ở track trên, video ở track dưới, chạy script là ra Fusion Clip có EKK Hologram + IntelliTrack. Kéo khung IntelliTrack 1 lên vật, bấm Track Forward. Có nút Hiện khung track, Xoá track. Cài kèm EKK Hologram. Resolve 21.1+.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-hologram-track-1.0.0.zip",
+   "install_contract": "ekk.package/1",
+   "kind": "lua",
+   "name": "EKK Hologram Track",
+   "platform": "macos",
+   "resolve_compatibility": "21.1+",
+   "sha256": "cfd53880f6f44c5d838c93d1414a194ffbef1c05a99047357837957c474deb0d",
+   "size": 10399,
+   "tool_id": "ekk-hologram-track",
+   "version": "1.0.0"
+  },
+  {
+   "category": "Edit",
+   "channel": "stable",
    "description": "Chữ 3 lớp (chữ chính + 2 chữ phụ), 2 line sáng bay vào chạm chữ: rung khung, tách màu RGB, vỡ chữ, vệt sáng quét. 4 mẫu chữ; rung 1 cú hoặc cả 3 lần; kiểu đường line: Cong hoặc Chữ C. Chỉnh chữ, font, màu, line, glow, hạt sáng, thời điểm chạm trong Inspector.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-line-rung-text-1.0.2.zip",
    "install_contract": "ekk.package/1",
@@ -241,6 +271,26 @@
    },
    "tool_id": "ekk-line-sang-core",
    "version": "2.5.2"
+  },
+  {
+   "category": "Edit",
+   "channel": "stable",
+   "description": "Biến logo PNG nền trong suốt thành logo 3D có ánh sáng, 2 mặt đều là logo. 9 kiểu vào (Xoay ngang, Lật dọc, Xoáy tròn, Bay từ xa, Rơi, Nhào lộn, Bật nảy…), xoay vào 180°/360°/720°. Kết thúc cuối clip: Shatter, Tan biến hoặc cả hai. Xem nhanh / Xuất final. Resolve Studio 21.1+.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-logo-3d-1.0.0.zip",
+   "install_contract": "ekk.package/1",
+   "kind": "drfx",
+   "name": "EKK Logo 3D",
+   "platform": "macos",
+   "resolve_compatibility": "21.1+",
+   "sha256": "9e7b31f9ddf0883c39d4d9d466af753fb7f66a15d7703cff3c379011383ebcc2",
+   "size": 706814,
+   "thumbnail": {
+    "sha256": "4dd98be91139bdc24943236478c837951befe32554b0e301a5be21304732839e",
+    "size": 36675,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-logo-3d-1.0.0.jpg"
+   },
+   "tool_id": "ekk-logo-3d",
+   "version": "1.0.0"
   },
   {
    "category": "Fusion",
