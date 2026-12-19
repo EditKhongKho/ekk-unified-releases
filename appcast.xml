@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.11</title>
-      <sparkle:version>215</sparkle:version><sparkle:shortVersionString>1.1.11</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.12</title>
+      <sparkle:version>216</sparkle:version><sparkle:shortVersionString>1.1.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Hiệu ứng âm thanh dùng được trên clip ghép (Compound Clip): Nghe thử, Áp dụng lên clip trong 1 bước, nút Về âm thanh gốc. Thêm công cụ EKK Logo 3D, EKK Hologram, EKK Hologram Track (cài được khi key có quyền) và ảnh thẻ mới cho công cụ.]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.11/EKK-Unified-1.1.11-215.zip" length="61678730" type="application/octet-stream" sparkle:edSignature="NQELVOsVfngHAnoB/JWG1yBe26UWa3tMSR5InGuQbtFkR+92Fo8zLoWg8blXENbw5SZl04f79xjv2+9Bjg0DDQ=="/></item>
+      <description><![CDATA[Sửa lỗi app bị treo (xoay vòng) khi mở trang Media lúc bộ nhớ đệm đã có ảnh xem trước.]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.12/EKK-Unified-1.1.12-216.zip" length="61678645" type="application/octet-stream" sparkle:edSignature="DU4Qw71633q7Ul5ZBCpE/bhrV618z3EhJSOhb1hsFYAmONg5iSeC/1J9MO+XWdBqtvoual41UFV1jzlXiJILAQ=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: RQHa1WzKZnLYwqXGOtmZpBajjqPWfJ6qoU5QFJK2wKGp94xgM8Uyk2hiMSEdpEUcaJgGnNp0nJ47DcmmAjDIBQ==
-length: 1039
+edSignature: KtgvP47cBVCX6ao09NUTOx7Tpj+I6v9zeB1I55KI0UpfdcVrmh3It1gqYTU/X3bcESfQYlozKSbV+1FHLxM+AQ==
+length: 865
 -->
