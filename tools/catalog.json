@@ -194,6 +194,11 @@
    "resolve_compatibility": "21.1+",
    "sha256": "c510ea92c043c5b95002ba69551f326b6857647aa81b1c61b890acf0475ba20e",
    "size": 12475,
+   "thumbnail": {
+    "sha256": "0a7de6af840f06a0a40f52bb3fd1aa7f5f94f2de350ed49e74265fc5b4ab08e4",
+    "size": 48860,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-hologram-1.0.0.jpg"
+   },
    "tool_id": "ekk-hologram",
    "version": "1.0.0"
   },
@@ -209,6 +214,11 @@
    "resolve_compatibility": "21.1+",
    "sha256": "cfd53880f6f44c5d838c93d1414a194ffbef1c05a99047357837957c474deb0d",
    "size": 10399,
+   "thumbnail": {
+    "sha256": "9354c0f005cc28446f669130d56cc179140a220e501fd9687fa0a63217a3bbc4",
+    "size": 60819,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-hologram-track-1.0.0.jpg"
+   },
    "tool_id": "ekk-hologram-track",
    "version": "1.0.0"
   },
