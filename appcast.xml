@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.12</title>
-      <sparkle:version>216</sparkle:version><sparkle:shortVersionString>1.1.12</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.13</title>
+      <sparkle:version>217</sparkle:version><sparkle:shortVersionString>1.1.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Sửa lỗi app bị treo (xoay vòng) khi mở trang Media lúc bộ nhớ đệm đã có ảnh xem trước.]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.12/EKK-Unified-1.1.12-216.zip" length="61678645" type="application/octet-stream" sparkle:edSignature="DU4Qw71633q7Ul5ZBCpE/bhrV618z3EhJSOhb1hsFYAmONg5iSeC/1J9MO+XWdBqtvoual41UFV1jzlXiJILAQ=="/></item>
+      <description><![CDATA[Thêm được file audio (nhạc tải từ YouTube, .m4a, .mp3, .wav…) vào DaVinci Resolve từ trang Media.]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.13/EKK-Unified-1.1.13-217.zip" length="61679980" type="application/octet-stream" sparkle:edSignature="D9A9bdG93G1NUcmirHLcXXisgHDMfH9WeWJ1pM6JrulhsSmoBxBK8kTi2mL2zI8/z+1AwmyskMuQV4IhassQDQ=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: KtgvP47cBVCX6ao09NUTOx7Tpj+I6v9zeB1I55KI0UpfdcVrmh3It1gqYTU/X3bcESfQYlozKSbV+1FHLxM+AQ==
-length: 865
+edSignature: H4Qrc6CDXWTTqrgd/Bo1a784+wgomw6EIRCjnmyXUL4JX+P3UqkcsL1AcCTlrVJ3GCKzJY3McxTm6bWB5luJCw==
+length: 867
 -->
