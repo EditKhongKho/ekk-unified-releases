@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.14</title>
-      <sparkle:version>218</sparkle:version><sparkle:shortVersionString>1.1.14</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.15</title>
+      <sparkle:version>219</sparkle:version><sparkle:shortVersionString>1.1.15</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Sound Vibe: dùng được clip đang chọn trên timeline làm âm nguồn; nhận âm, clip, video dài tới 5 phút (trước 30 giây). Audio FX: nhấn phím cách để phát / dừng nghe thử. Media: Áp dụng chờ Resolve lâu thì báo rõ và hướng dẫn; file đã chọn bị xoá hoặc chuyển chỗ thì tự bỏ chọn và báo tên file.]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.14/EKK-Unified-1.1.14-218.zip" length="61696819" type="application/octet-stream" sparkle:edSignature="Do8jH6YTYjN6JzIYnr5dvdFQgssyT8/oqgS7Z0Ugl2q//o2o/jqpdeRQfrjWxsJFsg7Ps4eKHs1bR+c/8PezCA=="/></item>
+      <description><![CDATA[Sound Vibe tự dọn bộ nhớ đệm: giữ tối đa 1 GB, xoá file tạm lâu không dùng (không đụng âm thanh đã thêm vào timeline).]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.15/EKK-Unified-1.1.15-219.zip" length="61704206" type="application/octet-stream" sparkle:edSignature="AG/Naj8zcCPN673DTb0HYveQtCOMqZanyPhU2HzgzeqoOTmBro86BdgT5w1qikMglB3TKW2OBXclhRd5SrQJDg=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: AF2xswtz6Ei1Iy/kkDqT/orXB9oht7WJE7pOIIcyxBvmym1let8rPSbSnvfAUUG2PSXdee+tGp4xkmkRbs01BQ==
-length: 1119
+edSignature: zPjNtzbTCQxW8zeiUWKy9O8xNu4ChlGEGodbI1yU5nuHi8/RiXX8t5vFaxkL016A+eUHmPLX6Q2nGaJWTXF5Dw==
+length: 903
 -->
