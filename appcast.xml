@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.13</title>
-      <sparkle:version>217</sparkle:version><sparkle:shortVersionString>1.1.13</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.14</title>
+      <sparkle:version>218</sparkle:version><sparkle:shortVersionString>1.1.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Thêm được file audio (nhạc tải từ YouTube, .m4a, .mp3, .wav…) vào DaVinci Resolve từ trang Media.]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.13/EKK-Unified-1.1.13-217.zip" length="61679980" type="application/octet-stream" sparkle:edSignature="D9A9bdG93G1NUcmirHLcXXisgHDMfH9WeWJ1pM6JrulhsSmoBxBK8kTi2mL2zI8/z+1AwmyskMuQV4IhassQDQ=="/></item>
+      <description><![CDATA[Sound Vibe: dùng được clip đang chọn trên timeline làm âm nguồn; nhận âm, clip, video dài tới 5 phút (trước 30 giây). Audio FX: nhấn phím cách để phát / dừng nghe thử. Media: Áp dụng chờ Resolve lâu thì báo rõ và hướng dẫn; file đã chọn bị xoá hoặc chuyển chỗ thì tự bỏ chọn và báo tên file.]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.14/EKK-Unified-1.1.14-218.zip" length="61696819" type="application/octet-stream" sparkle:edSignature="Do8jH6YTYjN6JzIYnr5dvdFQgssyT8/oqgS7Z0Ugl2q//o2o/jqpdeRQfrjWxsJFsg7Ps4eKHs1bR+c/8PezCA=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: H4Qrc6CDXWTTqrgd/Bo1a784+wgomw6EIRCjnmyXUL4JX+P3UqkcsL1AcCTlrVJ3GCKzJY3McxTm6bWB5luJCw==
-length: 867
+edSignature: AF2xswtz6Ei1Iy/kkDqT/orXB9oht7WJE7pOIIcyxBvmym1let8rPSbSnvfAUUG2PSXdee+tGp4xkmkRbs01BQ==
+length: 1119
 -->
