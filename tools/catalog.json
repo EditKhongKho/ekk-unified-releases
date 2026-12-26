@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T15:19:27Z",
+ "generated": "2026-12-26T08:18:33Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
@@ -121,6 +121,26 @@
    },
    "tool_id": "ekk-carousel-builder",
    "version": "1.1.0"
+  },
+  {
+   "category": "Edit",
+   "channel": "stable",
+   "description": "11 mẫu chuyển động cho ảnh tư liệu: lùi lộ mặt, đẩy vào, lướt ngang, xuyên sâu, hồ sơ, ảnh rơi, dòng thời gian… Kéo vào timeline, thả 3–5 ảnh PNG/JPG, gõ tên, vai trò, năm. Tự co giãn theo độ dài clip, có ô Hiệu năng cho máy yếu. Resolve Studio 21.1+.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-docu-photo-1.0.0.zip",
+   "install_contract": "ekk.package/1",
+   "kind": "drfx",
+   "name": "EKK Docu Photo",
+   "platform": "macos",
+   "resolve_compatibility": "21.1+",
+   "sha256": "6b0d68d86327fdae2ce7a3588939f6f3c2a376d5a863b815a488359c726bc4d7",
+   "size": 921594,
+   "thumbnail": {
+    "sha256": "594fad5681c47e59a7e0b5ecb5910e440563cc2488df468a646d7706a616da19",
+    "size": 141199,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-docu-photo-1.0.0.jpg"
+   },
+   "tool_id": "ekk-docu-photo",
+   "version": "1.0.0"
   },
   {
    "category": "Edit",
