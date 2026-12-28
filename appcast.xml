@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.17</title>
-      <sparkle:version>221</sparkle:version><sparkle:shortVersionString>1.1.17</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.18</title>
+      <sparkle:version>222</sparkle:version><sparkle:shortVersionString>1.1.18</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Sound Vibe: 36 cảnh có sẵn bấm một chạm; thêm Lọc tần (thông thấp, thông cao, thông dải, quét mở / đóng dần); ☆ Yêu thích và + thêm nhanh ngay trên từng dòng âm; Lưu file WAV ra máy để dùng ở phần mềm khác; bảng phím tắt (?).]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.17/EKK-Unified-1.1.17-221.zip" length="63530668" type="application/octet-stream" sparkle:edSignature="73ACcFGJkyFH9rsKud3g2cBfkfHzzlK5OJMANAHovwRwo70E5X2Sm5lvjRmeYNT9jla/vzgD9z5r+n2kW0zeDA=="/></item>
+      <description><![CDATA[Bản ổn định, sửa nhiều lỗi hiếm gặp: Thư viện âm thanh giữ mục Yêu thích khi thư mục tạm thời không đọc được, tìm tên có dấu không phân biệt chữ hoa thường; Hoàn tác Media Auto giữ clip đang dùng trên timeline; Thư viện tool không còn nhận nhầm bản trùng; app không bị tắt khi ổ đầy hoặc rút ổ; giấy phép tự hết báo “Ngày giờ bị lùi” sau khi Kiểm tra lại.]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.18/EKK-Unified-1.1.18-222.zip" length="63558387" type="application/octet-stream" sparkle:edSignature="SrevLG1BkyfakEbWZUzoV3jkLRSgNUpWu6ffjYvHpd+lRfmttHSwXY0mp8VQbYuR/yDiVzxNvdBgDmPerUr9CA=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: KI04ZPVqXzLR5m6Oh8ip37E+0y6+VwqC31YO07Zf05ibANDNJ3DGzdt3a9U8B9n2quKAfPdY4qJxd1nuh2/MDQ==
-length: 1038
+edSignature: vcyKSIj8usbwPtD/yD6EXJ9vrzdZcV88EFdtLXpqeAQzBQswS11qaDghPvVKJGq+LVaoluG2GsgiIkkeoMtOAg==
+length: 1221
 -->
