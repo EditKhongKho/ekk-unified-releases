@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.16</title>
-      <sparkle:version>220</sparkle:version><sparkle:shortVersionString>1.1.16</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.17</title>
+      <sparkle:version>221</sparkle:version><sparkle:shortVersionString>1.1.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Sound Vibe: âm dài (tới 5 phút) kéo bảng hiệu ứng mượt hơn, bấm Thêm vào timeline không còn phải chờ lâu.]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.16/EKK-Unified-1.1.16-220.zip" length="61704273" type="application/octet-stream" sparkle:edSignature="S1Y7RGPR0JYjihlp/ta8oHZeDztSC5pAWlF7gho5q52bZJrV0+/oE4BTIszRpGoxhU605wP1cDKp4KcuNYYKDg=="/></item>
+      <description><![CDATA[Sound Vibe: 36 cảnh có sẵn bấm một chạm; thêm Lọc tần (thông thấp, thông cao, thông dải, quét mở / đóng dần); ☆ Yêu thích và + thêm nhanh ngay trên từng dòng âm; Lưu file WAV ra máy để dùng ở phần mềm khác; bảng phím tắt (?).]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.17/EKK-Unified-1.1.17-221.zip" length="63530668" type="application/octet-stream" sparkle:edSignature="73ACcFGJkyFH9rsKud3g2cBfkfHzzlK5OJMANAHovwRwo70E5X2Sm5lvjRmeYNT9jla/vzgD9z5r+n2kW0zeDA=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: qtoup5/NQvuDC1z1FvGb69DLXdD+Sl5nLv9yFTdVdlEbdPqQnAxkoNXOFt7qPKS96Yr0LiuKbU28t2/2/kByCg==
-length: 886
+edSignature: KI04ZPVqXzLR5m6Oh8ip37E+0y6+VwqC31YO07Zf05ibANDNJ3DGzdt3a9U8B9n2quKAfPdY4qJxd1nuh2/MDQ==
+length: 1038
 -->
