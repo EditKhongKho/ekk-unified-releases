@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.19</title>
-      <sparkle:version>223</sparkle:version><sparkle:shortVersionString>1.1.19</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.20</title>
+      <sparkle:version>224</sparkle:version><sparkle:shortVersionString>1.1.20</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Đưa âm thanh xuống timeline nhanh hơn nhiều (Quick Add, Sound Vibe), cả trên máy yếu. Sửa lỗi file âm thanh đuôi .wav nhưng thật ra là MP3 không đưa xuống được. Audio FX và Sound Vibe hỗ trợ clip đổi tốc độ, clip ghép, Fusion clip.]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.19/EKK-Unified-1.1.19-223.zip" length="63600546" type="application/octet-stream" sparkle:edSignature="rLQxDjpHazg8qvSM+VEUQQJpC843zVJQz0HdaYr9p35OWrR3weuP6MtJoAdsBDmJDHQa5SaVb9HL49nVoAmlBg=="/></item>
+      <description><![CDATA[Quick Add nhanh hơn nữa: app giữ sẵn phần xử lý chạy nền nên mỗi lần chọn và đưa âm thanh xuống timeline không phải khởi động lại, máy yếu nhanh rõ rệt.]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.20/EKK-Unified-1.1.20-224.zip" length="63620172" type="application/octet-stream" sparkle:edSignature="BVYp6WfdZdUW+J9w/wqCmUI3bohgHJH416w4i4eXyOfyKSVkerSeCHgvqNs5oSIUc3WlJND4rjIG8oIuS1TnAw=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: uJJYOnPFacUnotU+Hu5VMbpa6z/Jn2weshGbYwJLkDzEHQ3qP2hL8lX/oveqPOx71XLYtlR41jzqxY8CfRQCBA==
-length: 1033
+edSignature: Z8mCZv2w6NOJUhaTUP19nMZJy5mfGxu3Eer15KDTlHuO7dz55H5wJtUikl/t3mjcIxjbvxlKruLvhCZ10uUGDw==
+length: 951
 -->
