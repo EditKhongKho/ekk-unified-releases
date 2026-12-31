@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.18</title>
-      <sparkle:version>222</sparkle:version><sparkle:shortVersionString>1.1.18</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.19</title>
+      <sparkle:version>223</sparkle:version><sparkle:shortVersionString>1.1.19</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Bản ổn định, sửa nhiều lỗi hiếm gặp: Thư viện âm thanh giữ mục Yêu thích khi thư mục tạm thời không đọc được, tìm tên có dấu không phân biệt chữ hoa thường; Hoàn tác Media Auto giữ clip đang dùng trên timeline; Thư viện tool không còn nhận nhầm bản trùng; app không bị tắt khi ổ đầy hoặc rút ổ; giấy phép tự hết báo “Ngày giờ bị lùi” sau khi Kiểm tra lại.]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.18/EKK-Unified-1.1.18-222.zip" length="63558387" type="application/octet-stream" sparkle:edSignature="SrevLG1BkyfakEbWZUzoV3jkLRSgNUpWu6ffjYvHpd+lRfmttHSwXY0mp8VQbYuR/yDiVzxNvdBgDmPerUr9CA=="/></item>
+      <description><![CDATA[Đưa âm thanh xuống timeline nhanh hơn nhiều (Quick Add, Sound Vibe), cả trên máy yếu. Sửa lỗi file âm thanh đuôi .wav nhưng thật ra là MP3 không đưa xuống được. Audio FX và Sound Vibe hỗ trợ clip đổi tốc độ, clip ghép, Fusion clip.]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.19/EKK-Unified-1.1.19-223.zip" length="63600546" type="application/octet-stream" sparkle:edSignature="rLQxDjpHazg8qvSM+VEUQQJpC843zVJQz0HdaYr9p35OWrR3weuP6MtJoAdsBDmJDHQa5SaVb9HL49nVoAmlBg=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: vcyKSIj8usbwPtD/yD6EXJ9vrzdZcV88EFdtLXpqeAQzBQswS11qaDghPvVKJGq+LVaoluG2GsgiIkkeoMtOAg==
-length: 1221
+edSignature: uJJYOnPFacUnotU+Hu5VMbpa6z/Jn2weshGbYwJLkDzEHQ3qP2hL8lX/oveqPOx71XLYtlR41jzqxY8CfRQCBA==
+length: 1033
 -->
