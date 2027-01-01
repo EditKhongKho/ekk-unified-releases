@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel><title>EKK Unified</title>
-    <item><title>EKK Unified 1.1.20</title>
-      <sparkle:version>224</sparkle:version><sparkle:shortVersionString>1.1.20</sparkle:shortVersionString>
+    <item><title>EKK Unified 1.1.21</title>
+      <sparkle:version>225</sparkle:version><sparkle:shortVersionString>1.1.21</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Quick Add nhanh hơn nữa: app giữ sẵn phần xử lý chạy nền nên mỗi lần chọn và đưa âm thanh xuống timeline không phải khởi động lại, máy yếu nhanh rõ rệt.]]></description>
-      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.20/EKK-Unified-1.1.20-224.zip" length="63620172" type="application/octet-stream" sparkle:edSignature="BVYp6WfdZdUW+J9w/wqCmUI3bohgHJH416w4i4eXyOfyKSVkerSeCHgvqNs5oSIUc3WlJND4rjIG8oIuS1TnAw=="/></item>
+      <description><![CDATA[EKK Unified 1.1.21 — Thêm tool EKK Intro 3D (15 mẫu intro giới thiệu sản phẩm). Sửa: app có thể tự tắt khi bấm Dock lúc đang mở; nghe thử file MP3 mang đuôi .wav bị nặng máy, đưa xuống timeline bị cắt đuôi; hoàn tác âm thanh tên tiếng Việt; nút Cài lại với tool cài từ kho; đọc thông tin âm thanh không còn bị treo khi Resolve bận.]]></description>
+      <enclosure url="https://github.com/EditKhongKho/ekk-unified-releases/releases/download/v1.1.21/EKK-Unified-1.1.21-225.zip" length="65056106" type="application/octet-stream" sparkle:edSignature="9MsvzFd0FRYCEtEQ1mTKnOPMzPQCZBI3ntgsO8aonEVlBFSNTHSYrpoaHHk5Xnlzj0hoKmRm17hJY3LziLy2CA=="/></item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Z8mCZv2w6NOJUhaTUP19nMZJy5mfGxu3Eer15KDTlHuO7dz55H5wJtUikl/t3mjcIxjbvxlKruLvhCZ10uUGDw==
-length: 951
+edSignature: XLYnwoRpgvowxJxv2jlZb4jLUjbChTL4Sxd7pBfiJ4Ez/eIHJUIlyEG03UZGmRngAQXfwcc3Cbw4mCBwUjTBBA==
+length: 1160
 -->
