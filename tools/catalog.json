@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T16:49:13Z",
+ "generated": "2027-01-01T20:27:14Z",
  "schema": "ekk.tool-catalog/1",
  "tools": [
   {
@@ -65,7 +65,7 @@
   {
    "category": "Edit",
    "channel": "stable",
-   "description": "EKK Beam Card Reveal 1.1: nền thu nhỏ, vệt sáng đỏ + hạt, vòng sóng đỏ, cụm thẻ bay vào; 6 kiểu xuất hiện. Mới: bản NGANG 16:9 (Full HD + 4K) và ô tích Hiệu ứng sau người (AI Depth Map). Resolve Studio 21.1+.",
+   "description": "EKK Beam Card Reveal 1.1: nền thu nhỏ, vệt sáng đỏ + hạt, vòng sóng đỏ, cụm thẻ bay vào; 6 kiểu xuất hiện. Mới: bản NGANG 16:9 (Full HD + 4K) và ô tích Hiệu ứng sau người (AI Depth Map). Cần font Inter 28pt. Resolve Studio 21.1+.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-beam-card-reveal-1.1.0.zip",
    "install_contract": "ekk.package/1",
    "kind": "drfx",
@@ -185,7 +185,7 @@
   {
    "category": "Edit",
    "channel": "stable",
-   "description": "3 title chữ nổi bật: Hero Combo (chữ trượt vào có hạt sáng, nổ bụp, chữ phụ, bong bóng icon), Hero Combo Ngang (Full HD + 4K) và Stack Pop (3 dòng chữ bật lên). Sửa chữ, icon, tốc độ, độ đàn hồi, motion blur trong Inspector. Cần font Inter.",
+   "description": "3 title chữ nổi bật: Hero Combo (chữ trượt vào có hạt sáng, nổ bụp, chữ phụ, bong bóng icon), Hero Combo Ngang (Full HD + 4K) và Stack Pop (3 dòng chữ bật lên). Sửa chữ, icon, tốc độ, độ đàn hồi, motion blur trong Inspector. Cần font Inter 24pt.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-hero-text-pack-2.4.0.zip",
    "install_contract": "ekk.package/1",
    "kind": "drfx",
@@ -245,13 +245,33 @@
   {
    "category": "Edit",
    "channel": "stable",
-   "description": "Chữ 3 lớp (chữ chính + 2 chữ phụ), 2 line sáng bay vào chạm chữ: rung khung, tách màu RGB, vỡ chữ, vệt sáng quét. 4 mẫu chữ; rung 1 cú hoặc cả 3 lần; kiểu đường line: Cong hoặc Chữ C. Chỉnh chữ, font, màu, line, glow, hạt sáng, thời điểm chạm trong Inspector.",
+   "description": "15 mẫu intro giới thiệu sản phẩm, 5 kiểu chuyển động, khung 16:9, 1:1, 9:16: kéo 3–5 ảnh hoặc clip, gõ tên là xong. Cài trước 2 font miễn phí Cal Sans và Playfair Display (Google Fonts). Xem trước giật thì bật Render Cache Smart. Resolve Studio 21.1+.",
+   "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-intro-3d-1.0.0.zip",
+   "install_contract": "ekk.package/1",
+   "kind": "drfx",
+   "name": "EKK Intro 3D",
+   "platform": "macos",
+   "resolve_compatibility": "21.1+",
+   "sha256": "baf9b25c697bdea44d29406570d25b7d49ed4c8fe86539f323d3c75a73abe290",
+   "size": 832246,
+   "thumbnail": {
+    "sha256": "e4450d915089bb767d30a492b0a2a15740fdf48ae76cd5c86b154296a9651f9b",
+    "size": 111813,
+    "url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-intro-3d-1.0.0.jpg"
+   },
+   "tool_id": "ekk-intro-3d",
+   "version": "1.0.0"
+  },
+  {
+   "category": "Edit",
+   "channel": "stable",
+   "description": "Chữ 3 lớp (chữ chính + 2 chữ phụ), 2 line sáng bay vào chạm chữ: rung khung, tách màu RGB, vỡ chữ, vệt sáng quét. 4 mẫu chữ; rung 1 cú hoặc cả 3 lần; kiểu đường line: Cong hoặc Chữ C. Chỉnh hết trong Inspector. Cần font Archivo Expanded, SVN-Gilroy.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-line-rung-text-1.0.2.zip",
    "install_contract": "ekk.package/1",
    "kind": "drfx",
    "name": "EKK Line Rung Text",
    "platform": "macos",
-   "resolve_compatibility": "19+",
+   "resolve_compatibility": "21.1+",
    "sha256": "ab625d680bfab6eb1e16d2121cd0f48a6d6878e7f72f752438477b69e9f1863f",
    "size": 226816,
    "thumbnail": {
@@ -271,7 +291,7 @@
    "kind": "drfx",
    "name": "EKK Line Sáng",
    "platform": "macos",
-   "resolve_compatibility": "19+",
+   "resolve_compatibility": "21.1+",
    "sha256": "631364af3f115e271d69d090eba687de9ede3978b983fb23db3dcb0a517ec638",
    "size": 791573,
    "thumbnail": {
@@ -291,7 +311,7 @@
    "kind": "fuse",
    "name": "EKK Line Sáng – Lõi",
    "platform": "macos",
-   "resolve_compatibility": "19+",
+   "resolve_compatibility": "21.1+",
    "sha256": "5dda4127b3bc7f7b812758b7daf42cb4c40f5af879ec0cb1a0045af9b6921a7f",
    "size": 912883,
    "thumbnail": {
@@ -391,7 +411,7 @@
    "kind": "drfx",
    "name": "EKK Page Curl",
    "platform": "macos",
-   "resolve_compatibility": "19+",
+   "resolve_compatibility": "21.1+",
    "sha256": "f75f923880857cc075278de8ca01d07e450ebff8dc9c0b656eaddb67964ec3d0",
    "size": 120779,
    "thumbnail": {
@@ -565,7 +585,7 @@
   {
    "category": "Edit",
    "channel": "stable",
-   "description": "Mở đầu vuốt chữ (5 kiểu), vệt sáng nhọn 2 đầu có glow + gradient, hạt sáng, 4 ảnh bay ra theo vệt sáng (PNG/JPG). Có Đảo ngược, Tốc độ, Độ trễ. 2 mẫu: Dọc 9:16 và Ngang (dùng cho cả Full HD và 4K). Mới 1.2.0: nút \"Ảnh bị đen? Bấm để sửa\" sửa ảnh tên có dấu kèm số, HEIC/WebP/AVIF.",
+   "description": "Mở đầu vuốt chữ (5 kiểu), vệt sáng nhọn 2 đầu có glow + gradient, hạt sáng, 4 ảnh bay ra theo vệt sáng (PNG/JPG). Có Đảo ngược, Tốc độ, Độ trễ. 2 mẫu: Dọc 9:16 và Ngang (dùng cho cả Full HD và 4K). Nút sửa ảnh bị đen (tên có dấu, HEIC/WebP/AVIF). Cần font Cal Sans.",
    "download_url": "https://github.com/EditKhongKho/ekk-unified-releases/releases/download/tools/ekk-text-line-sang-1.2.0.zip",
    "install_contract": "ekk.package/1",
    "kind": "drfx",
